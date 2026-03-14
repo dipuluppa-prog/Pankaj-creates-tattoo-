@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mystic Ink Veil Tattoo Studio</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#0b0b0b;
+color:#ffffff;
+}
+
+header{
+background:#000;
+padding:25px;
+text-align:center;
+border-bottom:2px solid #b76e79;
+}
+
+header h1{
+margin:0;
+color:#b76e79;
+letter-spacing:3px;
+font-size:32px;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:#ffffff;
+margin:0 15px;
+text-decoration:none;
+font-size:16px;
+}
+
+nav a:hover{
+color:#b76e79;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+background:#111;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+color:#b76e79;
+}
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+max-width:1000px;
+margin:auto;
+}
+
+.gallery-item{
+background:#151515;
+border-radius:8px;
+padding:10px;
+}
+
+.gallery-item img{
+width:100%;
+border-radius:6px;
+}
+
+.price{
+margin-top:10px;
+font-size:14px;
+color:#cccccc;
+}
+
+.about{
+max-width:800px;
+margin:auto;
+line-height:1.7;
+}
+
+.contact p{
+margin:8px 0;
+}
+
+.social a{
+display:inline-block;
+margin:10px;
+text-decoration:none;
+color:#b76e79;
+font-size:18px;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:20px;
+border-top:2px solid #b76e79;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Mystic Ink Veil</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Custom Tattoo Art</h2>
+
+<p>Minimal • Dotwork • Sacred Symbol Tattoos</p>
+
+</section>
+
+<section id="gallery" class="section">
+
+<h2>Available Tattoo Designs</h2>
+
+<br>
+
+<div class="gallery">
+
+<div class="gallery-item">
+
+<img src="tattoo1.jpg">
+
+<h3>Sacred Snake</h3>
+
+<div class="price">
+
+Small – ₹2000<br>
+Medium – ₹3500<br>
+Large – ₹5000
+
+</div>
+
+</div>
+
+<div class="gallery-item">
+
+<img src="tattoo2.jpg">
+
+<h3>Shiva Trishul</h3>
+
+<div class="price">
+
+Small – ₹1800<br>
+Medium – ₹3200<br>
+Large – ₹4500
+
+</div>
+
+</div>
+
+<div class="gallery-item">
+
+<img src="tattoo3.jpg">
+
+<h3>Lotus Mandala</h3>
+
+<div class="price">
+
+Small – ₹2500<br>
+Medium – ₹4000<br>
+Large – ₹5500
+
+</div>
+
+</div>
+
+<div class="gallery-item">
+
+<img src="tattoo4.jpg">
+
+<h3>Minimal Line Art</h3>
+
+<div class="price">
+
+Small – ₹1500<br>
+Medium – ₹2500<br>
+Large – ₹3500
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="section">
+
+<h2>About The Studio</h2>
+
+<div class="about">
+
+<p>
+
+Mystic Ink Veil Tattoo Studio specializes in minimalist,
+dotwork and sacred symbol tattoos. Every tattoo is designed
+with artistic precision and deep meaning.
+
+Our goal is to create tattoos that represent identity,
+spirituality and personal stories.
+
+We maintain strict hygiene standards and use
+high quality professional tattoo equipment.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="contact" class="section contact">
+
+<h2>Contact & Booking</h2>
+
+<p>Phone: +91 9000000000</p>
+
+<p>Location: Hooghly, West Bengal</p>
+
+<div class="social">
+
+<a href="#">Instagram</a>
+
+<a href="#">Facebook</a>
+
+<a href="#">WhatsApp</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Mystic Ink Veil Tattoo Studio</p>
+
+</footer>
+
+</body>
+</html>
